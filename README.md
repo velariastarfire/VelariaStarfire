@@ -7,9 +7,9 @@ Welcome to my command center. I specialize in computational logic, arbitrary-pre
 
 ## 🌌 Active Deployments & Frameworks
 
-* **[Immensum](https://github.com/velariastarfire/Immensum)**: A server-side, arbitrary-length numerical processing engine designed to bypass standard spreadsheet precision thresholds. (Flagship Release)
-* **Chronos**: Advanced celestial ephemeris tracking and orbital date range correlation algorithms. *(Proprietary Engine Core)*
-* **Atlas**: High-fidelity graphical rendering toolkit for complex non-linear data structures. *(Proprietary Engine Core)*
+* **[Immensum](https://github.com/velariastarfire/Immensum)**: The high-precision math engine built to break spreadsheet limitations. Processes massive integers and micro-decimals in Google Sheets with absolute, zero-loss fidelity. (Flagship Release)
+* **Chronos**: Advanced celestial ephemeris tracking and orbital date range correlation algorithms. *(Precision orbital & timeline calculation engine)*
+* **Atlas**: High-fidelity graphical rendering toolkit for complex non-linear data structures. *(Visualizer for complex, non-linear datasets)*
 * **Praxis**: Specialized architecture framework utilizing custom IPC mapping to bypass standard rendering boundaries. *(Proprietary Framework)*
 
 ---
