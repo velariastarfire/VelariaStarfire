@@ -1,7 +1,7 @@
 # Velaria Starfire 👋
 
 ### 🌱 Recursive Roots — Main Hub & App Showcase
-**[https://recursiveroots.lol/](https://recursiveroots.lol/)** is the central home for my tools, web apps, and ongoing projects—including where everything is tracked and updated as it grows.
+**[https://recursiveroots.lol/](https://recursiveroots.lol)** is the central home for my tools, web apps, and ongoing projects—including where everything is tracked and updated as it grows.
 
 ---
 
