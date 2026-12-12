@@ -1,5 +1,11 @@
 # Velaria Starfire 👋
-### Systems Architect & Astro-Mathematician
+
+### 🌱 Recursive Roots — Main Hub & App Showcase
+**[https://recursiveroots.lol/](https://recursiveroots.lol/)** is the central home for my tools, web apps, and ongoing projects—including where everything is tracked and updated as it grows.
+
+---
+
+**Systems Architect & Astro-Mathematician**
 
 Welcome to my command center. I specialize in computational logic, arbitrary-precision mathematical processing, and designing high-fidelity data structures.
 
